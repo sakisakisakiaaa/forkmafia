@@ -1,4 +1,4 @@
-const CACHE_NAME = 'forkmafia-web-v25';
+const CACHE_NAME = 'forkmafia-web-v27';
 
 self.addEventListener('install', (event) => {
   self.skipWaiting();
